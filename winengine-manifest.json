@@ -1,5 +1,5 @@
 {
-  "schema": "artdesk-winengine-repo-v2",
+  "schema": "artdesk-winengine-repo-v1",
   "repository_name": "ArtDesk Windows Engine ARM64 Runtime",
   "owner": "asfyatutorialgaming354-maker",
   "repo": "artdesk-windows-runtime",
