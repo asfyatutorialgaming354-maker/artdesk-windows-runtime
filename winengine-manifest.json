@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "repository_name": "ArtDesk Windows Engine ARM64 Runtime",
+  "owner": "asfyatutorialgaming354-maker",
+  "repo": "artdesk-windows-runtime",
+  "branch": "main",
+  "architecture": "arm64",
+  "status": "draft",
+  "updated_at": "2026-12-24",
+  "packages": []
+}
